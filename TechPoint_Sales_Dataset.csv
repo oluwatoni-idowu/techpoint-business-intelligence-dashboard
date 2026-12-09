@@ -1,0 +1,61 @@
+OrderID,OrderDate,Product,Category,Quantity,UnitPrice_NGN,UnitCost_NGN,Branch,Region
+TP1001,2026-01-13,Monitor,Computers,3,185000,145000,Ibadan,South West
+TP1002,2026-03-13,Smartphone,Phones,1,320000,255000,Lagos,South West
+TP1003,2026-08-05,Monitor,Computers,1,185000,145000,Ibadan,South West
+TP1004,2026-04-22,Laptop,Computers,2,750000,610000,Ibadan,South West
+TP1005,2026-10-15,Keyboard,Accessories,2,25000,13000,Ibadan,South West
+TP1006,2026-04-23,Monitor,Computers,4,185000,145000,Port Harcourt,South South
+TP1007,2026-01-04,Keyboard,Accessories,2,25000,13000,Abuja,North Central
+TP1008,2026-06-24,Monitor,Computers,3,185000,145000,Port Harcourt,South South
+TP1009,2026-06-22,Smartphone,Phones,1,320000,255000,Lagos,South West
+TP1010,2026-02-19,Laptop,Computers,3,750000,610000,Port Harcourt,South South
+TP1011,2026-01-23,Tablet,Tablets,4,280000,220000,Abuja,North Central
+TP1012,2026-07-13,Keyboard,Accessories,1,25000,13000,Ibadan,South West
+TP1013,2026-07-05,Keyboard,Accessories,5,25000,13000,Abuja,North Central
+TP1014,2026-01-24,Smartphone,Phones,2,320000,255000,Ibadan,South West
+TP1015,2026-04-30,Tablet,Tablets,1,280000,220000,Ibadan,South West
+TP1016,2026-08-21,Wireless Mouse,Accessories,3,18000,9000,Abuja,North Central
+TP1017,2026-07-01,Smartphone,Phones,2,320000,255000,Abuja,North Central
+TP1018,2026-02-06,Monitor,Computers,5,185000,145000,Abuja,North Central
+TP1019,2026-10-01,Monitor,Computers,2,185000,145000,Lagos,South West
+TP1020,2026-07-14,Smartphone,Phones,3,320000,255000,Port Harcourt,South South
+TP1021,2026-06-16,Monitor,Computers,1,185000,145000,Lagos,South West
+TP1022,2026-06-11,Smartphone,Phones,4,320000,255000,Ibadan,South West
+TP1023,2026-04-19,Tablet,Tablets,5,280000,220000,Ibadan,South West
+TP1024,2026-04-19,Monitor,Computers,4,185000,145000,Abuja,North Central
+TP1025,2026-03-15,Wireless Mouse,Accessories,3,18000,9000,Port Harcourt,South South
+TP1026,2026-10-15,Smartphone,Phones,5,320000,255000,Lagos,South West
+TP1027,2026-10-26,Tablet,Tablets,4,280000,220000,Port Harcourt,South South
+TP1028,2026-03-12,Tablet,Tablets,5,280000,220000,Lagos,South West
+TP1029,2026-01-25,Wireless Mouse,Accessories,1,18000,9000,Ibadan,South West
+TP1030,2026-08-05,Smartphone,Phones,5,320000,255000,Lagos,South West
+TP1031,2026-07-15,Laptop,Computers,5,750000,610000,Port Harcourt,South South
+TP1032,2026-10-11,Wireless Mouse,Accessories,1,18000,9000,Abuja,North Central
+TP1033,2026-10-02,Monitor,Computers,3,185000,145000,Ibadan,South West
+TP1034,2026-02-27,Monitor,Computers,3,185000,145000,Abuja,North Central
+TP1035,2026-08-21,Wireless Mouse,Accessories,1,18000,9000,Lagos,South West
+TP1036,2026-09-14,Monitor,Computers,2,185000,145000,Abuja,North Central
+TP1037,2026-06-02,Keyboard,Accessories,5,25000,13000,Ibadan,South West
+TP1038,2026-03-20,Keyboard,Accessories,3,25000,13000,Lagos,South West
+TP1039,2026-06-15,Smartphone,Phones,4,320000,255000,Ibadan,South West
+TP1040,2026-07-05,Laptop,Computers,3,750000,610000,Ibadan,South West
+TP1041,2026-05-04,Smartphone,Phones,5,320000,255000,Ibadan,South West
+TP1042,2026-09-06,Laptop,Computers,1,750000,610000,Ibadan,South West
+TP1043,2026-03-07,Keyboard,Accessories,4,25000,13000,Lagos,South West
+TP1044,2026-05-16,Keyboard,Accessories,5,25000,13000,Lagos,South West
+TP1045,2026-04-19,Keyboard,Accessories,5,25000,13000,Port Harcourt,South South
+TP1046,2026-06-09,Monitor,Computers,4,185000,145000,Lagos,South West
+TP1047,2026-08-13,Monitor,Computers,5,185000,145000,Abuja,North Central
+TP1048,2026-05-07,Wireless Mouse,Accessories,2,18000,9000,Ibadan,South West
+TP1049,2026-01-11,Laptop,Computers,5,750000,610000,Abuja,North Central
+TP1050,2026-04-23,Keyboard,Accessories,1,25000,13000,Lagos,South West
+TP1051,2026-04-28,Laptop,Computers,1,750000,610000,Ibadan,South West
+TP1052,2026-02-06,Laptop,Computers,5,750000,610000,Abuja,North Central
+TP1053,2026-09-06,Smartphone,Phones,2,320000,255000,Abuja,North Central
+TP1054,2026-10-20,Keyboard,Accessories,5,25000,13000,Lagos,South West
+TP1055,2026-08-31,Wireless Mouse,Accessories,4,18000,9000,Lagos,South West
+TP1056,2026-02-19,Smartphone,Phones,4,320000,255000,Ibadan,South West
+TP1057,2026-07-30,Tablet,Tablets,4,280000,220000,Port Harcourt,South South
+TP1058,2026-02-20,Monitor,Computers,1,185000,145000,Ibadan,South West
+TP1059,2026-02-25,Wireless Mouse,Accessories,2,18000,9000,Abuja,North Central
+TP1060,2026-10-02,Smartphone,Phones,4,320000,255000,Lagos,South West
